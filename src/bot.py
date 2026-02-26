@@ -232,7 +232,8 @@ def tick(ctx, cfg, data_client, trading_client, risk_mgr) -> None:
             ctx.entry_price = None
             ctx.direction = None
             ctx.trade_qty = 0
-        _set_state(ctx, BotState.LOCKED)
+        if ctx.state != BotState.LOCKED:
+            _set_state(ctx, BotState.LOCKED)
         return
 
     # --- State: IDLE → try to arm ---
