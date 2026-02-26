@@ -71,7 +71,7 @@ class StrategyConfig:
     symbol: str = "SPY"
     max_trades_per_day: int = 5
     risk_pct: float = 0.01
-    gap_threshold: float = 0.005
+    gap_threshold: float = 0.002
     band_lookback: int = 20
     band_mult: float = 2.0
     entry_window_minutes: int = 30
